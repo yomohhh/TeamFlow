@@ -5,7 +5,8 @@ services:
       - "8000:8000"
     environment:
       DATABASE_URL: postgresql+psycopg://teamflow:teamflow_dev@db:5432/teamflow
-
+    volumes:
+      - ./migrations:/app/migrations
   db:
     image: postgres:17
     environment:
